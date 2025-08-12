@@ -1,0 +1,14 @@
+docx
+gradio
+ipywidgets
+kagglehub
+matplotlib
+numpy
+pandas
+pdfplumber
+scikit-learn
+seaborn
+sentence-transformers
+spacy
+tqdm
+wordcloud
